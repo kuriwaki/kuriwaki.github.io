@@ -60,6 +60,7 @@
   color: #373737;
 }
 .notes-prose h2 { margin-top: 30px; }
+.notes-benefits > li::marker { content: "☑ "; }
 .notes-prose .notes-table-compact {
   display: table;
   width: 450px;
@@ -85,6 +86,8 @@
 .notes-figure > a { display: block; }
 .notes-figure img { display: block; width: auto; max-width: 100%; height: auto; max-height: 70vh; margin: 0 auto; }
 .notes-figure figcaption { display: block; margin: 10px 0 0; color: #6f777d; font-family: inherit; font-size: 13px; line-height: 1.5; }
+.notes-video { width: 100%; aspect-ratio: 16 / 9; }
+.notes-video iframe { display: block; width: 100%; height: 100%; border: 0; }
 .notes-carousel-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; border: 1px solid #e5e5e5; border-radius: 4px; }
 .notes-carousel-track:focus-visible { outline: 2px solid #267cb9; outline-offset: 2px; }
 .notes-carousel-slide { flex: 0 0 100%; scroll-snap-align: start; padding: 10px; box-sizing: border-box; }

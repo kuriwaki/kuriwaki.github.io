@@ -68,10 +68,10 @@ The default layout and URL pattern are set in `_config.yml`. These posts use `/b
 
 Every teaching blog post automatically ends with a suggested citation. The shared post layout inserts `_includes/blog-teaching-footer.html`; no footer text is needed in individual Markdown files. This applies to existing and future posts.
 
-The citation uses the author's full name from `_data/authors.yml`, the full title as plain text, and the date shown in the byline:
+The citation uses the author's full name from `_data/authors.yml`, the full post title as plain text, the blog title from `blog-teaching/index.html`, and the date shown in the byline:
 
 ```text
-Author Title, Month Day, Year. URL
+Author, Post title, Blog title, Month Day, Year. URL
 ```
 
 The citation uses `teaching_blog.public_url`, so even a local preview supplies the public website address.

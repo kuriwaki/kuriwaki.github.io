@@ -1,5 +1,6 @@
 {% assign citation_author = site.data.authors[include.post.author] %}
 {% assign citation_title = include.post.title | markdownify | strip_html | normalize_whitespace %}
+{% assign citation_blog = site.pages | where: 'url', '/blog-teaching/' | first %}
 {% assign citation_url = include.post.url | relative_url | prepend: site.teaching_blog.public_url %}
 {% assign source_ref = site.github.build_revision | default: site.teaching_blog.source_branch | default: 'main' %}
 {% assign source_path = include.post.path | split: '/' %}
@@ -9,7 +10,7 @@
 <footer class="notes-post-footer">
   <p class="notes-citation">
     <strong>For sharing:</strong><br>
-    {{ citation_author.name | escape }}, {{ citation_title | escape_once }}, <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: '%B %-d, %Y' }}</time>. <a href="{{ citation_url | escape }}">{{ citation_url | escape }}</a>
+    {{ citation_author.name | escape }}, {{ citation_title | escape_once }}, <cite>{{ citation_blog.title | escape }}</cite>, <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: '%B %-d, %Y' }}</time>. <a href="{{ citation_url | escape }}">{{ citation_url | escape }}</a>
   </p>
   <p class="notes-citation">
     <a href="{{ repository_url }}/commits/{{ encoded_source_ref }}/{{ encoded_source_path }}">GitHub history</a>

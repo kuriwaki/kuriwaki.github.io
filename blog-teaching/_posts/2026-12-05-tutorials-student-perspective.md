@@ -1,20 +1,21 @@
 ---
 title: "Reflections on Tutorials: The Student Perspective"
 author: tina
-summary: Observations from sitting in on small-group tutorials that replaced office hours, and what to watch for when facilitating them.
+short_title: Reflections on small drill sections
+date: 2026-12-05
 ---
 
 ## What we tried
 
 In a [previous post](/blog-teaching/stanford-RCT/), Shiro explains the motivations and mechanics behind switching to tutorials in lieu of office hours. Essentially, tutorials give students a focused opportunity to work through statistical concepts in a small group as the teaching fellow presents a sequence of questions, gives students a few minutes to attempt them, and asks students to explain their answers.
 
-It’s been a few weeks of implementing the tutorials, which we hold in 4 time slots, with students primarily grouped by similar educational background (i.e., BA, BA/MA, graduate students). I attended one tutorial during the first week, and two tutorials during the third week; each time it was a different group of students. Here is a reflection on how this format is affecting the student learning experience.
+It’s been a few weeks of implementing the tutorials, which we hold in 4 time slots, with students primarily grouped by similar educational background. I attended one tutorial during the first week, and two tutorials during the third week; each time it was a different group of students. Here is a reflection on how this format is affecting the student learning experience.
 
 ## What we noticed
 
-From the 3 tutorials I’ve sat in, I believe students are learning and engaging more at these tutorials, compared to the office hours I’ve observed at the start of the year. While attendance at tutorials is not mandatory, the students that choose to show up are able to really hone their understanding. In the first week, out of 19 students, 18 came; in the second, 15 showed up; in the third, [TODO: Shiro to fill in week 3 attendance]. I suspect the reason for the low attendance during the third week is that tutorials were held the two days before Thanksgiving break, so many students alerted the TF that they would not be able to attend due to travel. When attendance was uneven, it limited how many students benefited from this format.
+From the 3 tutorials I’ve sat in, I believe students are learning and engaging more at these tutorials, compared to the office hours I’ve observed at the start of the year. While attendance at tutorials is not mandatory, the students that choose to show up are able to really hone their understanding. Attendance was near-perfect in the first week and decreased substantially by the third week. I suspect the reason for the low attendance during the third week is that tutorials were held the two days before Thanksgiving break, so many students alerted the TF that they would not be able to attend due to travel. When attendance was uneven, it limited how many students benefited from this format.
 
-When students arrive, they are given a handout for what the tutorial will cover. For example, the handout shown below asks students to calculate survey weights and then explain how weighting affects bias and variance, connecting calculations with conceptual understanding.
+When students arrive, they are given a handout for what the tutorial will cover. For example, the handout below was used in the third section.
 
 <figure class="notes-figure">
   <a href="{{ '/blog-teaching/images/tutorial-handout.png' | relative_url }}" aria-label="View full-size tutorial handout">

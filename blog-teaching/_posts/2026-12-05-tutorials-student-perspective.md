@@ -2,7 +2,7 @@
 title: "Reflections on Tutorials: The Student Perspective"
 author: tina
 short_title: Reflections on small drill sections
-date: 2026-12-05
+date: 2026-12-12
 ---
 
 ## What we tried

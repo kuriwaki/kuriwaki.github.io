@@ -2,14 +2,14 @@
 title: "Reflections on Tutorials: The Student Perspective"
 author: tina
 short_title: Reflections on small drill sections
-date: 2026-12-12
+date: 2026-12-10
 ---
 
 ## What we tried
 
 In a [previous post](/blog-teaching/stanford-RCT/), Shiro explains the motivations and mechanics behind switching to tutorials in lieu of office hours. Essentially, tutorials give students a focused opportunity to work through statistical concepts in a small group as the teaching fellow presents a sequence of questions, gives students a few minutes to attempt them, and asks students to explain their answers.
 
-It’s been a few weeks of implementing the tutorials, which we hold in 4 time slots, with students primarily grouped by similar educational background. I attended one tutorial during the first week, and two tutorials during the third week; each time it was a different group of students. Here is a reflection on how this format is affecting the student learning experience.
+It’s been a few weeks of implementing the tutorials, which we hold in 5 time slots, with students primarily grouped by similar educational background. I attended one tutorial during the first week, and two tutorials during the third week; each time it was a different group of students. Here is a reflection on how this format is affecting the student learning experience.
 
 ## What we noticed
 

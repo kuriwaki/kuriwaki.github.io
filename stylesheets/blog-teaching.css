@@ -99,6 +99,9 @@
 .notes-carousel-controls button:focus-visible { outline: 2px solid #267cb9; outline-offset: 2px; }
 .notes-carousel-status { min-width: 4em; color: #6f777d; font-size: 13px; text-align: center; }
 .notes-page details[open] { font-style: normal; }
+.notes-toggle > summary { cursor: pointer; }
+.notes-toggle > summary::after { content: " · Click to expand"; }
+.notes-toggle[open] > summary::after { content: " · Click to collapse"; }
 .notes-post-footer { position: static; float: none; width: auto; bottom: auto; margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 13px; }
 .notes-citation { line-height: 1.6; overflow-wrap: anywhere; }
 .notes-post-footer time { font: inherit; color: inherit; }

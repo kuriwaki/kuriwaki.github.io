@@ -59,10 +59,12 @@ I think the solution though, is _not_ to have 100% of an undergrad class's grade
 
 4: _Change_: In this policy, you can see I was positive about using Grammarly and having that count as "not AI" (see my writing policy), but have since noticed comemnts that such tools may be using AI to humanize and pass the Pangram filter. Of course, when Pangram improves, such edits will be caught
 
-5: _New material_: I found Tom Pepinsky's critique of AI writing (even if it is produces new facts) resonate with me (citation below). He argues that it _should_ matter who wrote the passage, not just whether the things writen in the writing is true or not. He also highlights th need to respect reader's time.
+5: _New material_: I found Tom Pepinsky's critique of AI writing (even if it is produces new facts) resonate with me (citation below). He argues that it _should_ matter who wrote the passage, not just whether the things writen in the writing is true or not. He also highlights the need to respect reader's time.
+I only found about Joan Eleanor O'Bryan's use of Pangram after writing this post (thanks to Josh Kalla for sharing), but it is almost identical to what I had been planning to do in October. See below.
 
 ## References
 
-- Aronow, P. M. (2026). [A Paper without an LLM Disclosure Is Cause for Suspicion](https://pmaronow.github.io/llm-disclosure.pdf). October 4.
+- Aronow, P. M. (2026). [A Paper without an LLM Disclosure Is Cause for Suspicion](https://pmaronow.github.io/llm-disclosure.pdf). October 4, 2026
 - McCartan, Cory. [Best Practices for Computational Research Workflow](https://corymccartan.com/workflow/#ai-guidelines), “AI Guidelines” section.
+- O'Bryan, Joan Eleanor. [X Thred on using Pangram for Undergraduate Essays](https://x.com/joaneleanor_/status/2133223031518470272), December 16, 2026.
 - Pepinsky, Tom.  (2026). [Academic Writing and AI: A reader's policy](https://tompepinsky.com/wp-content/uploads/2026/11/academic-writing-with-ai.pdf)

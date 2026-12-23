@@ -25,7 +25,7 @@
       <nav class="notes-nav notes-post-index" aria-labelledby="notes-post-index-title">
         <h2 id="notes-post-index-title"><a href="{{ '/blog-teaching/' | relative_url }}">All Posts</a></h2>
         <ol class="notes-post-list" reversed start="{{ sidebar_posts.size }}">
-          {% for post in sidebar_posts limit: 10 %}
+          {% for post in sidebar_posts %}
           {% assign full_sidebar_title = post.title | markdownify | strip_html | normalize_whitespace %}
           {% assign sidebar_title = post.short_title | default: post.title | markdownify | strip_html | normalize_whitespace %}
           <li><a href="{{ post.url | relative_url }}" title="{{ full_sidebar_title | escape_once }}"{% if post.url == page.url %} aria-current="page"{% endif %}>{{ sidebar_title | escape_once }}</a></li>
